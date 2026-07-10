@@ -1,4 +1,4 @@
-# PrimerProgramaEnAngular
+# App de peliculas en Angular
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 20.1.3.
 
@@ -57,3 +57,20 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+
+
+
+
+
+
+
+
+Se implemento la pantalla Home donde se muestyra la lista de las peliculas mas populares con un boton de add to cart que todavia no esta implemnentado.
+
+
+<img width="1850" height="959" alt="Captura de pantalla 2026-07-10 193851" src="https://github.com/user-attachments/assets/44a4333a-8c8a-4384-97c2-8549818c68be" />
+
+
+<img width="1859" height="959" alt="Captura de pantalla 2026-07-10 193931" src="https://github.com/user-attachments/assets/d93750eb-1af8-4090-b644-cbed7af06dd4" />
+
+
