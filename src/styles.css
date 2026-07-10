@@ -1,1 +1,12 @@
-/* You can add global styles to this file, and also import other style files */
+/* Global styles: make whole background black and text readable */
+html, body, app-root {
+	height: 100%;
+	margin: 0;
+	background-color: #000 !important;
+	color: #fff;
+}
+
+/* Ensure full-height container stretches over black background */
+.app-container {
+	background-color: #000;
+}

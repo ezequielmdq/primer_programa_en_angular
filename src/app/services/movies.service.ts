@@ -1,23 +1,22 @@
-import { inject, Injectable } from '@angular/core';
+import { Inject, Injectable, InjectionToken } from '@angular/core';
 import { HttpClient } from '@angular/common/http';
 import { Observable } from 'rxjs';
+import { Pagina } from '../data/pagina';
 
-@Injectable({
-  providedIn: 'root'
-})
+
+
+export const REST_URL = new InjectionToken("https://api.themoviedb.org/3/movie/popular");
+
+@Injectable()
 export class MoviesService {
 
-
-  private http = inject(HttpClient);
-  
   private apiKey = '02910252245f8276bb2edbf724510082';
-  private apiUrl = 'https://api.themoviedb.org/3/movie/popular';
+  
+  constructor(private http: HttpClient, @Inject(REST_URL) private url: string) {}
 
-  constructor() {}
-
-  getMovies(): Observable<any> {
-    return this.http.get(
-      `${this.apiUrl}?api_key=${this.apiKey}&language=es`
+  getMovies(): Observable<Pagina> {
+    return this.http.get<Pagina>(
+      `${this.url}?api_key=${this.apiKey}&language=es`
     );
   }
 }

@@ -1,0 +1,19 @@
+<div class="app-container">
+  <header class="header">
+<h1>🎬 Movies Store</h1>
+</header>
+  <div class="movies-container">
+  <div class="movie-cards" *ngFor="let movie of movies">
+    <div class="movie-card">
+      <div class="image-wrap">
+        <img 
+          [src]="imageBaseUrl + movie.poster_path" 
+          [alt]="movie.original_title"
+        />
+        <button class="add-to-cart" type="button">Add to cart</button>
+      </div>
+       <h3>{{ movie.original_title }}</h3>
+    </div>
+  </div>
+    </div>
+  </div>
